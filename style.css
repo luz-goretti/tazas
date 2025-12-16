@@ -1,0 +1,124 @@
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #fdf6e6; /* Fondo beige suave que combina con dorado */
+    color: #4a3b23;
+}
+
+/* ENCABEZADO */
+header {
+    background: #b38b00; /* Dorado oscuro */
+    color: #fff;
+    padding: 20px;
+    text-align: center;
+    font-size: 28px;
+    letter-spacing: 1px;
+    box-shadow: 0 4px 12px rgba(179,139,0,0.4);
+}
+
+/* MENÚ DE NAVEGACIÓN */
+nav {
+    background: #d4af37; /* Dorado */
+    text-align: center;
+    padding: 10px 0;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin: 0 15px;
+    font-weight: 600;
+}
+
+nav a:hover {
+    text-shadow: 0 0 8px #fff;
+}
+
+/* HERO */
+.hero {
+    padding: 40px 20px;
+    background: linear-gradient(#b38b00, #d4af37);
+    color: white;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+.hero h1 {
+    font-size: 40px;
+    text-shadow: 0 0 10px rgba(255,255,255,0.5);
+}
+
+/* TÍTULOS */
+.titulo-seccion {
+    padding-left: 20px;
+    color: #b38b00;
+    font-weight: bold;
+    font-size: 28px;
+    margin-top: 40px;
+}
+
+/* PRODUCTOS */
+.productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    box-shadow: 0 5px 20px rgba(212,175,55,0.35);
+    text-align: center;
+    border: 2px solid #d4af37;
+    transition: .3s;
+}
+
+.card:hover {
+    transform: scale(1.03);
+    box-shadow: 0 8px 25px rgba(212,175,55,0.5);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    border: 2px solid #b38b00;
+}
+
+/* PRECIOS */
+.precio {
+    font-size: 20px;
+    font-weight: bold;
+    color: #b38b00;
+    margin: 10px 0;
+}
+
+/* BOTONES */
+button {
+    background: #b38b00;
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: .3s;
+    font-size: 15px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(179,139,0,0.4);
+}
+
+button:hover {
+    background: #d4af37;
+    box-shadow: 0 5px 15px rgba(212,175,55,0.5);
+}
+
+/* FOOTER */
+footer {
+    background: #b38b00;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    font-size: 18px;
+}
